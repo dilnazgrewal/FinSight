@@ -25,3 +25,5 @@ ai_cache.json
 # Virtual environments
 .venv/
 venv/
+
+sample_statements/

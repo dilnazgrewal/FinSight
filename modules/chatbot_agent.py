@@ -48,7 +48,7 @@ def answer_query(df: pd.DataFrame, query: str, chat_history: list):
     """
     data_summary = _create_data_summary(df)
 
-    llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash-lite",
+    llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite",
                                  convert_system_message_to_human=True)
 
     # UPDATED: A much more sophisticated prompt for a smarter agent

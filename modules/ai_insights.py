@@ -39,7 +39,7 @@ def generate_financial_summary(df: pd.DataFrame, metrics: dict) -> str:
         """
 
         # 3. Call the Gemini API
-        model = genai.GenerativeModel("gemini-2.5-flash-lite")
+        model = genai.GenerativeModel("gemini-3.5-flash-lite")
         response = model.generate_content(prompt)
         
         return response.text

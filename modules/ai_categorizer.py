@@ -76,7 +76,7 @@ def _categorize_with_gemini(descriptions: list, debug=False, retries=2):
     Transactions: {json.dumps(to_query, ensure_ascii=False)}
     """
 
-    model = genai.GenerativeModel("gemini-2.5-flash-lite")
+    model = genai.GenerativeModel("gemini-3.5-flash-lite")
 
     for attempt in range(retries):
         try:

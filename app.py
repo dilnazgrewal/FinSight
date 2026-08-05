@@ -298,7 +298,7 @@ def answer_query(df, query):
     Uses Gemini API to analyze user's transactions and provide concise financial insights.
     """
     try:
-        model = genai.GenerativeModel("gemini-2.5-flash-lite")
+        model = genai.GenerativeModel("gemini-3.5-flash-lite")
         csv_preview = df.head(10).to_string(index=False)
 
         prompt = f"""
